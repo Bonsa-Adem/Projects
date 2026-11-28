@@ -19,7 +19,7 @@ body{
 }
 h1{
   text-align: center;
-  padding: 1rem 0;
+  padding: 1.5rem 0;
 }
 .container{
   display: flex;
@@ -43,6 +43,7 @@ button{
   align-items: center;
   padding: 2rem 0;
   font-size: 1.8rem;
+  white-space: nowrap;
 }
 span{
   color: rgb(255, 174, 0);
@@ -52,7 +53,8 @@ span{
   color: aliceblue;
 }
 .container2 p{
-  padding: 0.2rem 0;
+  padding: 0.3rem 0;
+  white-space: nowrap;
 }
 
 .btn{
@@ -68,7 +70,10 @@ span{
   justify-content: center;
 }
 @media(max-width: 750px){
-  body {transform: scale(0.5);}
+  .container{
+    padding: 0 1rem;
+  }
+  
 }
 
 button:hover{
