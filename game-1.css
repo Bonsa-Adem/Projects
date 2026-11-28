@@ -67,7 +67,7 @@ span{
   justify-content: center;
 }
 @media(max-width: 650px){
-  body {transform: scale(0.8);}
+  body {transform: scale(0.6);}
 }
 
 button:hover{
