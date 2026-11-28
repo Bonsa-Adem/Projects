@@ -72,6 +72,13 @@ span{
 @media(max-width: 750px){
   .container{
     padding: 0 1rem;
+    transform: scale(0.5);
+  }
+  .container2{
+    transform: scale(0.6);
+  }
+  .container3{
+    transform: scale(0.8);
   }
   
 }
