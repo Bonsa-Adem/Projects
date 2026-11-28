@@ -36,6 +36,7 @@ button{
   width: 12rem;
   height: 12rem;
   border-radius: 1rem;
+  border: solid 2px black;
 }
 .container2{
   width: 100%;
@@ -78,6 +79,12 @@ span{
   }
   .container3{
     transform: scale(0.85);
+  }
+  button{
+    transform: scale(0.55);
+  }
+  .moves{
+    transform: scale(0.75);
   }
   
 }
