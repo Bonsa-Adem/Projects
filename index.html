@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rock-Paper-Scissors Game</title>
+    <link rel="stylesheet" href="game-1.css">
+
+    <!--online lineicons-->
+    <link rel="stylesheet" href="https://cdn.lineicons.com/5.1/line/lineicons.css">
+  </head>
+  <body>
+    <h1>Rock-Paper-Scissors</h1>
+    <div class="container">
+        <button class="rock" onclick="
+        playGame(`Rock`);
+      ">✊</button>
+      <button class="Paper"onclick="
+      playGame(`Paper`);
+      ">✋</button>
+        <button class="scissors" onclick="
+        playGame(`Scissors`);
+      ">✌️</button>
+    </div>
+
+    <div class="container2">
+      <p class="results"></p>
+      <p class="moves"></p>
+      <p class="scores"></p>
+    </div>
+    <div class="container3">
+      <button class="js-remove btn">Reset Score</button>
+      <button class="btn js-auto-play" onclick="autoPlay();">Auto-Play</button>
+    </div>
+
+    <script src="game-1.js"></script>
+  </body>
+</html>
