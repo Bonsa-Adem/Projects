@@ -37,6 +37,7 @@ button{
   height: 12rem;
   border-radius: 1rem;
   border: solid 2px black;
+  cursor: pointer;
 }
 .container2{
   width: 100%;
@@ -67,6 +68,7 @@ span{
   height: auto;
   align-self: center;
   border: solid 2px black;
+  cursor: pointer;
 }
 
 .container3{
@@ -81,16 +83,21 @@ span{
     transform: scale(0.85);
   }
   button{
-    transform: scale(0.55);
+    width: 6rem;
+    height: 6rem;
   }
   .moves{
-    transform: scale(0.75);
+    transform: scale(0.7);
   }
+  .btn{
+  color: aliceblue;
+  font-size: 1.5rem;
+  width: auto;
+  height: auto;
+  align-self: center;
+  border: solid 2px black;
+  cursor: pointer;
+}
   
 }
 
-button:hover{
-  transform: scale(1.05);
-  background-color: rgb(29, 29, 29);
-  cursor: pointer;
-}
